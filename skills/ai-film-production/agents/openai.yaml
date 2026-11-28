@@ -1,0 +1,4 @@
+interface:
+  display_name: "ai-film-production（AI 影片制作）"
+  short_description: "通过任务与风险智能路由，把剧本、参考资产、锁风控点、提示词净稿、声音与验片组织为可执行 AI 影片制作流程"
+  default_prompt: "使用 $ai-film-production，先按任务车道与风险开关分诊，再读取所需参考完成制作方案、提交稿或排错交付。"

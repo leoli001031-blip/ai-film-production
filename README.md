@@ -8,8 +8,6 @@
 npx -y skills add leoli001031-blip/ai-film-production -g --all
 ```
 
-> 若仓库设为私有，需本机已配置 GitHub 访问凭据；也可先 `git clone` 到本地后，指向本地仓库路径执行 `npx -y skills add <本地仓库路径> -g --all`。
-
 ## 使用
 
 安装后，可以这样开始：
